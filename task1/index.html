@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 1.1 - jQuery Toggle Highlight</title>
+
+    <script scr="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        .highlight {
+            background: yellow;
+            padding: 4px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Imperative (jQuery) Version</h2>
+
+    <button id="toggleBtn">Toggle Highlight</button>
+
+    <p id="textPara">
+        This paragraph will be highlighted when you click button.
+    </p>
+
+    <script>
+        // Imperative DOM manioulation using jQuery
+        $("#toggleBtn").on("click", function () {
+            $("#textPara").toggleClass("highlight");
+        })
+    </script>"
+</body>
+</html>

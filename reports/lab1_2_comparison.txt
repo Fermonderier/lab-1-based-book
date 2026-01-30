@@ -1,0 +1,16 @@
+Lab 1.2 Explanation - React as the View Layer
+
+React is typically referred to as the "View Layer" of an application. Its primary role is to take data,
+such as component state, and generate a user innterface that accurately reflects it.
+Ract doesn't provide built-in tools for routing or data fetching by default—instead, it specialized in fast,
+efficient UI rendering and state-driven updates.
+
+The lab's Counter component illustrates this perfectly. It uses the useState hook to manage the counter value.
+When users click "Increment" or "Decrement," setCount updates the state, and React automatically re-renders the component to show the new count. 
+Developers avoid manual DOM edits or selectors entirely.
+
+At its core, React relies on the virtual DOM—an in-memory representation of the real DOM. 
+State changes trigger a new virtual tree, which React diffs against the previous one, then applies only the essential patches to the actual DOM. 
+This boosts performance and keeps the UI in sync with data.
+
+These ideas align with Chapter 1 sections like "React is just the view layer," "Setting up a new React project," and "Performance matters."

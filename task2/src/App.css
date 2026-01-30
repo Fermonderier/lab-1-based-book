@@ -1,0 +1,11 @@
+/* Minimal styles for Lab 1.1 React app */
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.highlight {
+            background: yellow;
+            padding: 4px;
+            border-radius: 6px;
+        }

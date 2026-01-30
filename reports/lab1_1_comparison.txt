@@ -1,0 +1,21 @@
+Lab 1.1 Report - Declarative vs Imperative UI (React vs jQuery)
+
+Imperative UI development requires programmers to write detallied, step-by-step instructions for
+updating the page. In the JQuery version of this lab, code manually selects DOM elements with
+selectors, attaches clik handlers to the button, and toggles the "highlight" class using methods
+like toggleClass(). Developers must handle element finding, event setup, and direct DOM changes themselves.
+
+Declarative UI, on the other hand, describes the desired UI based on current state, letting the 
+framework handle updates. React uses a boolean state variable isHighlighted to control the 
+paragraph's className. Button cliks trigger setlsHighlighted to flip the state, and React
+automatically re-renders the component, syncing the DOM seamlessly.
+
+This reflects Charapter 1's discussion of "Declarative UI structures" and "Data changes over time."
+React treats UI as a function of data-state changes lead to automatic UI updates-avoiding
+reptitive manual class tweaks scattered around the code.
+
+Declarative approaches scale better for complex UIs with interconnected elements. Imperative 
+code breeds scattered DOM manipulations and tough-to-track logic. React keeps changes 
+centralized in state, improving readability, predictability, and maintenance. For larger apps, this
+reduces errors and simplifies understanding UI behavior.
+
